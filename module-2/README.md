@@ -1,4 +1,4 @@
-state-schema.ipynb
+state-schema.ipynb :-> Done
 state-reducers.ipynb
 multiple-schemas.ipynb
 trim-filter-messages.ipynb
