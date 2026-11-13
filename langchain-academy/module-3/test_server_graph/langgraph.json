@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agent": "./breakpoints.py:graph"
+  },
+  "env": ".env"
+}
